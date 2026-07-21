@@ -1,0 +1,2 @@
+Run
+chmod +x init.sh
